@@ -1,7 +1,7 @@
 ## Hi there, I'm IcyMichiko 👋
 ![maimai DX Card](https://maimaidx.app/api/card?name=IcyBlue&rating=16586&icon=250403&plate=459104&frame=609102&title=409001&class=25&dan=23&region=sdgb)
 
-![Ref:Rain](https://chu.maimaidx.app/api/card?name=Ref%3ARain&level=50&reborn=2&rating=17.31&team=XQ+Esports&teamColor=1&emblem=6&emblemBase=6&battleRank=19&scoreRank=13&overPower=99.50&trophy=8762&character=26230&nameplate=10371&format=png)
+![Ref:Rain](https://chu.maimaidx.app/api/card?name=Ref%3ARain&level=50&reborn=2&rating=17.31&team=XQ+Esports&teamColor=1&emblem=6&emblemBase=6&battleRank=19&scoreRank=13&overPower=99.50&trophy=8762&character=26230&nameplate=1&format=png)
 
 - 🎓 Student at **Xi’an Jiaotong-Liverpool University**.
 - 📍 From **Hainan**, studying in **Suzhou**.
